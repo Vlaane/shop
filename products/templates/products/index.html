@@ -1,0 +1,26 @@
+{% extends 'products/base.html' %}
+{% load static %}
+
+{% block css %}
+    <link href="{% static 'vendor/css/index.css' %}" rel="stylesheet">
+{% endblock %}
+
+{% block content %}
+    <section>
+        <!--    <div class="alert alert-light text-center" role="alert">-->
+        <!--        Информационное сообщение-->
+        <!--    </div>-->
+        <div class="container-fluid d-flex justify-content-center align-items-center" style="height: 100vh;">
+            <div class="row">
+                <div class="col-12">
+                    <button id="start-purchase-btn" type="button" class="btn btn-primary btn-xl">
+                        <a id="start-purchase-link" href="{% url 'products:index' %}"
+                           class="text-white text-decoration-none">
+                            Начать покупки
+                        </a>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock %}

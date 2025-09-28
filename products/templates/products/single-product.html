@@ -1,0 +1,38 @@
+{% extends 'products/base.html' %}
+{% load static %}
+{% load humanize %}
+
+{% block css %}
+    <link rel="stylesheet" href="{% static 'vendor/css/single-product.css' %}">
+{% endblock %}
+
+{% block content %}
+    <div class="product-detail">
+        <h1>{{ product.name }}</h1>
+        {% if product.image %}
+            <img src="{{ product.image.url }}" alt="{{ product.name }}" class="img-fluid">
+        {% else %}
+            <p>Изображение не доступно</p>
+        {% endif %}
+
+        <a id="start-purchase-link" href="{% url 'products:basket_add' product.id %}">
+            <button id="start-purchase-btn">Добавить в корзину</button>
+        </a>
+
+        <p class="price">Цена: {{ product.price|intcomma }} руб.</p>
+        <p>Описание: Термохромный чехол, меняющий цвет от температуры с чёрного на цвет в названии товара. Чехол
+            выполнен из полиуретана (PU — приятный на ощупь, гладкий материал). Температура перехода цвета — 33 градуса.
+
+            Внутри чехол проклеен защитной мембраной. Края чехла изнутри отполированы для сохранности корпуса телефона
+            от царапин.</p>
+    </div>
+
+    <script>
+        function addToCart() {
+            alert("Товар добавлен в корзину!");
+        }
+    </script>
+{% endblock %}
+
+
+

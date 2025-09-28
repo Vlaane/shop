@@ -1,0 +1,62 @@
+/* styles.css */
+
+body {
+    font-family: 'Arial', sans-serif;
+    min-height: 100vh;
+    padding-top: 56px;
+    color: white;
+    background-color: #f8f9fa; /* Светлый фон для контраста */
+}
+
+.product-detail {
+    max-width: 800px;
+    margin: auto;
+    background-color: rgba(35, 54, 78, 0.9); /* Полупрозрачный темно-синий фон */
+    border-radius: 15px; /* Увеличили радиус скругления */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); /* Увеличили тень для глубины */
+    padding: 30px; /* Увеличили отступы */
+    transition: transform 0.3s; /* Добавили плавный эффект при наведении */
+}
+
+.product-detail:hover {
+    transform: scale(1.02); /* Эффект увеличения при наведении */
+}
+
+.product-detail img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px; /* Увеличили радиус скругления изображения */
+}
+
+.product-detail h1,
+.product-detail h2 {
+    color: white;
+}
+
+.product-detail .price {
+    font-size: 24px; /* Увеличили размер шрифта для цены */
+    background-image: linear-gradient(90deg, #28a745, #85e0a8); /* Градиентный цвет для цены */
+    -webkit-background-clip: text; /* Применяем градиент к тексту */
+    -webkit-text-fill-color: transparent; /* Делаем текст прозрачным для градиента */
+}
+
+/* Кнопка */
+button {
+    background-color: #2a3e5c; /* Цвет кнопки */
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 20px; /* Увеличили отступы для большей высоты */
+    cursor: pointer;
+    font-size: 1.5rem;
+    width: 100%;
+    display: block;
+    margin-top: 20px; /* Отступ сверху */
+    transition: background-color 0.3s, transform 0.3s; /* Плавный переход при наведении */
+}
+
+button:hover {
+    background-color: #1a273a; /* Темный цвет при наведении */
+    transform: translateY(-2px); /* Легкий подъем кнопки при наведении */
+}
+

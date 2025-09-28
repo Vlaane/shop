@@ -1,0 +1,15 @@
+[
+  {
+    "model": "socialaccount.socialapp",
+    "pk": 1,
+    "fields": {
+      "provider": "github",
+      "provider_id": "github.com",
+      "name": "GitHub",
+      "client_id": "Ov23lidIl6rQTJjDKC0C",
+      "secret": "266af6dd761813abfc73a168cca44c8f892333e3",
+      "key": "",
+      "settings": {}
+    }
+  }
+]

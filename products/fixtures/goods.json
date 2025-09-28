@@ -1,0 +1,398 @@
+[
+  {
+    "model": "products.product",
+    "pk": 11,
+    "fields": {
+      "name": "For IPhone XR (Синий)",
+      "description": "",
+      "price": "690.00",
+      "quantity": 1,
+      "image": "products_images/Без_MagSafe_синий_XR.JPEG",
+      "category": 7
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 12,
+    "fields": {
+      "name": "For IPhone XR (Зелёный)",
+      "description": "",
+      "price": "690.00",
+      "quantity": 1,
+      "image": "products_images/Без_MagSafe_зеленый_XR.JPEG",
+      "category": 7
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 13,
+    "fields": {
+      "name": "For IPhone 11 (Зелёный)",
+      "description": "",
+      "price": "690.00",
+      "quantity": 2,
+      "image": "products_images/Без_MagSafe_зелёный_DHnMtwh.JPEG",
+      "category": 7
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 14,
+    "fields": {
+      "name": "For IPhone 12/12 Pro (Синий)",
+      "description": "",
+      "price": "690.00",
+      "quantity": 3,
+      "image": "products_images/Без_MagSafe_синий_uUEf4TT.JPEG",
+      "category": 7
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 15,
+    "fields": {
+      "name": "For IPhone 12/12 Pro (Зелёный)",
+      "description": "",
+      "price": "690.00",
+      "quantity": 2,
+      "image": "products_images/Без_MagSafe_зелёный_ZF5tvou.JPEG",
+      "category": 7
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 16,
+    "fields": {
+      "name": "For IPhone 12 Pro Max (Синий)",
+      "description": "",
+      "price": "690.00",
+      "quantity": 1,
+      "image": "products_images/Без_MagSafe_синий_JVtYdhc.JPEG",
+      "category": 7
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 17,
+    "fields": {
+      "name": "For IPhone 12 Pro Max (Зелёный)",
+      "description": "",
+      "price": "690.00",
+      "quantity": 1,
+      "image": "products_images/Без_MagSafe_зелёный_g8nrnHt.JPEG",
+      "category": 7
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 18,
+    "fields": {
+      "name": "For IPhone 13/14 (Синий)",
+      "description": "",
+      "price": "690.00",
+      "quantity": 9,
+      "image": "products_images/Без_MagSafe_синий_Y8cXJ4F.JPEG",
+      "category": 7
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 19,
+    "fields": {
+      "name": "For IPhone 13/14 (Зелёный)",
+      "description": "",
+      "price": "690.00",
+      "quantity": 12,
+      "image": "products_images/Без_MagSafe_зелёный_N8G2cTR.JPEG",
+      "category": 7
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 20,
+    "fields": {
+      "name": "For IPhone 13 Pro (Синий)",
+      "description": "",
+      "price": "690.00",
+      "quantity": 2,
+      "image": "products_images/Без_MagSafe_синий_eglXtm2.JPEG",
+      "category": 7
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 21,
+    "fields": {
+      "name": "For IPhone 13 Pro (Зелёный)",
+      "description": "",
+      "price": "690.00",
+      "quantity": 4,
+      "image": "products_images/Без_MagSafe_зелёный_bGgIf7f.JPEG",
+      "category": 7
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 22,
+    "fields": {
+      "name": "For IPhone 13 Pro Max (Синий)",
+      "description": "",
+      "price": "690.00",
+      "quantity": 1,
+      "image": "products_images/Без_MagSafe_синий_LRr2rSd.JPEG",
+      "category": 7
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 23,
+    "fields": {
+      "name": "For IPhone 13 Pro Max (Зелёный)",
+      "description": "",
+      "price": "690.00",
+      "quantity": 1,
+      "image": "products_images/Без_MagSafe_зелёный_yo05tvU.JPEG",
+      "category": 7
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 24,
+    "fields": {
+      "name": "For IPhone 14 Pro (Синий)",
+      "description": "",
+      "price": "690.00",
+      "quantity": 1,
+      "image": "products_images/Без_MagSafe_синий_sa58fti.JPEG",
+      "category": 7
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 25,
+    "fields": {
+      "name": "For IPhone 13/14 (Синий)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 4,
+      "image": "products_images/MagSafe_синий.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 26,
+    "fields": {
+      "name": "For IPhone 13/14 (Зелёный)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 5,
+      "image": "products_images/MagSafe_зелёный.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 27,
+    "fields": {
+      "name": "For IPhone 13/14 (Красный)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 2,
+      "image": "products_images/MagSafe_красный.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 28,
+    "fields": {
+      "name": "For IPhone 13 Pro (Зелёный)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 1,
+      "image": "products_images/MagSafe_зелёный_rrDaebL.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 29,
+    "fields": {
+      "name": "For IPhone 14 Pro (Зелёный)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 1,
+      "image": "products_images/MagSafe_зелёный_XYgjWK0.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 30,
+    "fields": {
+      "name": "For IPhone 14 Pro Max (Зелёный)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 1,
+      "image": "products_images/MagSafe_зелёный_YYEvYde.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 31,
+    "fields": {
+      "name": "For IPhone 15 (Зелёный)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 3,
+      "image": "products_images/MagSafe_зелёный_wf246eo.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 32,
+    "fields": {
+      "name": "For IPhone 15 (Синий)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 2,
+      "image": "products_images/MagSafe_синий_IIDy5GR.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 33,
+    "fields": {
+      "name": "For IPhone 15 (Красный)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 3,
+      "image": "products_images/MagSafe_красный_n7ESNlm.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 34,
+    "fields": {
+      "name": "For IPhone 15 Pro (Зелёный)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 1,
+      "image": "products_images/MagSafe_зелёный_Ap4H4hj.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 35,
+    "fields": {
+      "name": "For IPhone 15 Pro (Синий)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 2,
+      "image": "products_images/MagSafe_синий_JKz9hJN.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 36,
+    "fields": {
+      "name": "For IPhone 15 Pro Max (Зелёный)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 1,
+      "image": "products_images/MagSafe_зелёный_j6y04YL.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 37,
+    "fields": {
+      "name": "For IPhone 15 Pro Max (Синий)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 1,
+      "image": "products_images/MagSafe_синий_ZNZj7ft.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 38,
+    "fields": {
+      "name": "For IPhone 16 Pro (Синий)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 4,
+      "image": "products_images/MagSafe_синий_zGp28YH.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 39,
+    "fields": {
+      "name": "For IPhone 16 Pro (Зелёный)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 4,
+      "image": "products_images/MagSafe_зелёный_L8jVxsx.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 40,
+    "fields": {
+      "name": "For IPhone 16 Pro (Красный)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 2,
+      "image": "products_images/MagSafe_красный_6wtynIV.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 41,
+    "fields": {
+      "name": "For IPhone 16 (Синий)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 5,
+      "image": "products_images/MagSafe_синий_16.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 42,
+    "fields": {
+      "name": "For IPhone 16 (Зелёный)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 1,
+      "image": "products_images/MagSafe_зелёный_16.JPEG",
+      "category": 6
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 43,
+    "fields": {
+      "name": "For IPhone 16 (Красный)",
+      "description": "",
+      "price": "890.00",
+      "quantity": 2,
+      "image": "products_images/MagSafe_красный_16.JPEG",
+      "category": 6
+    }
+  }
+]
